@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#496244">
+  <title>Wybór menu – Ziołowa Dolina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="hero-overlay">
+        <div class="brand">ZIOŁOWA DOLINA</div>
+        <h1>Wybór menu</h1>
+        <p>Prosimy o zaznaczenie jednej odpowiedzi w każdej kategorii.</p>
+      </div>
+    </header>
+
+    <form id="menuForm" class="form">
+      <section class="card">
+        <h2>1. Imię i nazwisko</h2>
+        <input type="text" name="name" required autocomplete="name" placeholder="Wpisz imię i nazwisko">
+      </section>
+
+      <section class="card">
+        <h2>2. Które menu wybierasz?</h2>
+        <div class="grid two">
+          <label class="choice featured">
+            <input type="radio" name="menu" value="Menu 240 zł" required>
+            <span class="choice-body">
+              <strong>Menu 240 zł / osoba</strong>
+              <small>Przyjęcie do 8 godzin</small>
+            </span>
+          </label>
+
+          <label class="choice featured premium">
+            <input type="radio" name="menu" value="Menu 260 zł">
+            <span class="choice-body">
+              <strong>Menu 260 zł / osoba</strong>
+              <small>Przyjęcie do 10 godzin</small>
+              <small class="extra">+ mini burgery z filetem drobiowym</small>
+            </span>
+          </label>
+        </div>
+        <p class="note"><strong>Różnica:</strong> wariant 260 zł trwa 2 godziny dłużej i zawiera dodatkowo mini burgery.</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Wybierz przystawkę</h2>
+        <div class="grid two">
+          <label class="choice"><input type="radio" name="starter" required value="Tradycyjny pasztet z grzanką czosnkową i dressingiem malinowo-figowym"><span>Tradycyjny pasztet z grzanką czosnkową i dressingiem malinowo-figowym</span></label>
+          <label class="choice"><input type="radio" name="starter" value="Carpaccio z pieczonego buraka z białym serem, rukolą i orzechami włoskimi"><span>Carpaccio z pieczonego buraka z białym serem, rukolą i orzechami włoskimi</span></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>4. Wybierz zupę</h2>
+        <div class="grid three">
+          <label class="choice"><input type="radio" name="soup" required value="Rosół domowy z kurczaka zagrodowego z makaronem"><span>Rosół domowy z kurczaka zagrodowego z makaronem</span></label>
+          <label class="choice"><input type="radio" name="soup" value="Krem z pieczonej papryki i pomidora z emulsją śmietankową"><span>Krem z pieczonej papryki i pomidora z emulsją śmietankową</span></label>
+          <label class="choice"><input type="radio" name="soup" value="Krem pieczarkowy z grzankami i oliwą ziołową"><span>Krem pieczarkowy z grzankami i oliwą ziołową</span></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>5. Wybierz danie główne</h2>
+        <div class="grid two">
+          <label class="choice"><input type="radio" name="main" required value="Roladka drobiowa z bekonem, mozzarellą i suszonymi pomidorami"><span>Roladka drobiowa z bekonem, mozzarellą i suszonymi pomidorami</span></label>
+          <label class="choice"><input type="radio" name="main" value="Medaliony z polędwiczki wieprzowej"><span>Medaliony z polędwiczki wieprzowej, sos grzybowy i ziemniaki pieczone</span></label>
+          <label class="choice"><input type="radio" name="main" value="Pieczony filet sandacza"><span>Pieczony filet sandacza, sos maślano-cytrynowy i puree chrzanowe</span></label>
+          <label class="choice"><input type="radio" name="main" value="Danie dziecięce – polędwiczki drobiowe z frytkami i mizerią"><span>Danie dziecięce – polędwiczki drobiowe z frytkami i mizerią</span></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>6. Wybierz deser</h2>
+        <div class="grid three">
+          <label class="choice"><input type="radio" name="dessert" required value="Panna cotta z musem owocowym i kruszonką"><span>Panna cotta z musem owocowym i kruszonką</span></label>
+          <label class="choice"><input type="radio" name="dessert" value="Waniliowe banoffee z mascarpone i sosem karmelowym"><span>Waniliowe banoffee z mascarpone i sosem karmelowym</span></label>
+          <label class="choice"><input type="radio" name="dessert" value="Domowe lody śmietankowe z gorącymi wiśniami"><span>Domowe lody śmietankowe z gorącymi wiśniami</span></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>7. Alergie, dieta, uwagi</h2>
+        <textarea name="notes" rows="4" placeholder="Pole opcjonalne"></textarea>
+      </section>
+
+      <section class="submit-card">
+        <label class="consent">
+          <input type="checkbox" required>
+          <span>Potwierdzam poprawność wybranych odpowiedzi.</span>
+        </label>
+        <button id="submitBtn" type="submit">Wyślij odpowiedź</button>
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
